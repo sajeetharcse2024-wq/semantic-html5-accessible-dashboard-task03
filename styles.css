@@ -1,0 +1,93 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #202124;
+  background: #f4f6f9;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  background: #ffffff;
+  padding: 10px;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+header, footer {
+  background: #17365d;
+  color: white;
+  padding: 20px;
+}
+
+header nav a {
+  color: white;
+  margin-right: 20px;
+}
+
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 70vh;
+}
+
+aside {
+  background: #e1e8f0;
+  padding: 20px;
+}
+
+main {
+  padding: 24px;
+}
+
+section, article, form {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  margin: 8px 0 16px;
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+a:focus, button:focus, input:focus, textarea:focus {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #777;
+  padding: 12px;
+  text-align: left;
+}
+
+@media (max-width: 700px) {
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+}
