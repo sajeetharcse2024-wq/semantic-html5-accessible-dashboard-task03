@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accessible enterprise dashboard">
+  <title>Enterprise Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Enterprise Dashboard</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Dashboard</a>
+      <a href="reports.html">Reports</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="dashboard-layout">
+    <aside aria-label="Dashboard sidebar">
+      <h2>Menu</h2>
+      <nav aria-label="Sidebar navigation">
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="reports.html">Reports</a></li>
+          <li><a href="#contact">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="main-content">
+      <section aria-labelledby="overview-heading">
+        <h2 id="overview-heading">Dashboard Overview</h2>
+        <article>
+          <h3>Total Users</h3>
+          <p>1,250</p>
+        </article>
+        <article>
+          <h3>Active Projects</h3>
+          <p>24</p>
+        </article>
+      </section>
+
+      <section aria-labelledby="table-heading">
+        <h2 id="table-heading">Recent Projects</h2>
+        <table>
+          <caption>Project status overview</caption>
+          <thead>
+            <tr>
+              <th scope="col">Project</th>
+              <th scope="col">Owner</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Website Redesign</td>
+              <td>Alex</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>Data Migration</td>
+              <td>Sam</td>
+              <td>In Progress</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="contact" aria-labelledby="form-heading">
+        <h2 id="form-heading">Contact Form</h2>
+        <form>
+          <fieldset>
+            <legend>Enter your details</legend>
+
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="full-name"
+              type="text" autocomplete="name" required>
+
+            <label for="email">Email address</label>
+            <input id="email" name="email"
+              type="email" autocomplete="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message"
+              rows="4" required></textarea>
+
+            <button type="submit">Send message</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <section aria-labelledby="dialog-heading">
+        <h2 id="dialog-heading">Dialog Example</h2>
+        <button type="button" id="open-dialog">Open dialog</button>
+
+        <dialog id="info-dialog" aria-labelledby="dialog-title">
+          <h2 id="dialog-title">Dashboard Information</h2>
+          <p>This is an accessible modal dialog example.</p>
+          <button type="button" id="close-dialog">Close</button>
+        </dialog>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Enterprise Dashboard</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
